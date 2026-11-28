@@ -1,6 +1,11 @@
 # AeroSpace: i3-style tiling. Docs: https://nikitabobko.github.io/AeroSpace/guide
 # Keys avoid Helix's Alt bindings; layout and resize live in sub-modes.
 
+config-version = 2
+
+# Workspaces that stay alive even when empty (matches the alt-1…9 bindings)
+persistent-workspaces = ["1", "2", "3", "4", "5", "6", "7", "8", "9"]
+
 start-at-login = true
 enable-normalization-flatten-containers = true
 enable-normalization-opposite-orientation-for-nested-containers = true
